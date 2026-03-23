@@ -22,8 +22,8 @@
 2.  Open your browser and go to: http://localhost:8501
 3.  In the sidebar:
     Enter your OpenAI API key.
-    Enter the title for the video script.
-4.  Click the Generate Script button and wait for the script to appear.
+    Enter the product title.
+4.  Click the Generate button and wait for the content to appear.
 
 ## Requirements
 Python 3.11+
